@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "ICG SPARC pilot experiment"
+authors:
+  - family-names: Rayasam
+    given-names: Gayatri
+  - family-names: S
+    given-names: Dwarakesh
